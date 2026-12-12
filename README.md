@@ -68,16 +68,16 @@
 ## GitHub Analytics & Achievements
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shaikyaseenm&show_icons=true&theme=tokyonight&hide_border=true" alt="shaikyaseenm GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaikyaseenm&layout=compact&theme=tokyonight&hide_border=true" alt="shaikyaseenm Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shaikyaseenm&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=1800" alt="shaikyaseenm GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaikyaseenm&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="shaikyaseenm Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shaikyaseenm&theme=tokyonight&hide_border=true" alt="shaikyaseenm Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=shaikyaseenm&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="shaikyaseenm Contribution Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=shaikyaseenm&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="shaikyaseenm GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=shaikyaseenm&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=6" alt="shaikyaseenm GitHub Trophies" />
 </p>
 
 ---
